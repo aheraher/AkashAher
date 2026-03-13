@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>परिचय पत्र</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:'Noto Serif Devanagari',serif;
+background:#f5efe6;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+/* MAIN CARD */
+
+.card{
+
+width:100%;
+max-width:820px;
+
+background:#fffaf4;
+
+border:6px double #a00000;
+
+padding:35px;
+
+text-align:center;
+
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+}
+
+/* MANTRA */
+
+.mantra{
+
+color:#8b0000;
+font-size:18px;
+line-height:1.8;
+margin-bottom:12px;
+
+}
+
+/* TITLE */
+
+.title{
+
+font-size:30px;
+color:#7a0000;
+margin-bottom:18px;
+font-weight:600;
+
+}
+
+/* TABLE */
+
+.table{
+
+width:100%;
+border-collapse:separate;
+border-spacing:0 8px;
+
+}
+
+.label{
+
+text-align:right;
+color:#a00000;
+font-weight:600;
+padding-right:10px;
+width:42%;
+font-size:18px;
+
+}
+
+.colon{
+
+width:10px;
+
+}
+
+.value{
+
+text-align:left;
+font-size:18px;
+
+}
+
+/* SECTION */
+
+.section{
+
+margin-top:22px;
+
+}
+
+.section h3{
+
+color:#7a0000;
+margin-bottom:8px;
+font-size:22px;
+
+}
+
+/* BUTTONS */
+
+.buttons{
+
+margin-top:18px;
+
+}
+
+button{
+
+background:#8b0000;
+color:white;
+border:none;
+padding:10px 18px;
+margin:6px;
+font-size:15px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#a00000;
+
+}
+
+.footer{
+
+margin-top:15px;
+font-size:17px;
+color:#555;
+
+}
+
+/* TABLET */
+
+@media (max-width:768px){
+
+.card{
+padding:25px;
+}
+
+.title{
+font-size:26px;
+}
+
+.label{
+font-size:16px;
+}
+
+.value{
+font-size:16px;
+}
+
+}
+
+/* MOBILE */
+
+@media (max-width:480px){
+
+.card{
+padding:20px;
+}
+
+.title{
+font-size:24px;
+}
+
+.mantra{
+font-size:16px;
+}
+
+.label{
+font-size:15px;
+}
+
+.value{
+font-size:15px;
+}
+
+button{
+font-size:14px;
+padding:8px 14px;
+}
+
+}
+
+/* PRINT */
+
+@media print{
+
+body{
+background:white;
+padding:0;
+}
+
+.buttons{
+display:none;
+}
+
+.card{
+
+box-shadow:none;
+border:3px solid #000;
+padding:20px;
+
+}
+
+}
+
+</style>
+
+<script>
+
+function downloadPDF(){
+
+window.print();
+
+}
+
+function shareWhatsApp(){
+
+let message = `
+परिचय पत्र
+
+नाव : आकाश विलास आहेर
+जन्मतारीख : ३०/१२/२००१
+उंची : ५ फूट ८ इंच
+जात : एन टी डी वंजारी
+कुलदैवत : रेणुका माता
+
+संपर्क :
+9270417889
+9623479098
+`;
+
+let url="https://wa.me/?text="+encodeURIComponent(message);
+
+window.open(url,'_blank');
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="mantra">
+
+|| श्री रेणुकामाता प्रसन्न || <br>
+|| श्री गणेशाय नमः || <br>
+|| श्री खंडेराय प्रसन्न ||
+
+</div>
+
+<div class="title">परिचय पत्र</div>
+
+<table class="table">
+
+<tr><td class="label">नाव</td><td class="colon">:</td><td class="value">आकाश विलास आहेर</td></tr>
+
+<tr><td class="label">जन्म तारीख</td><td class="colon">:</td><td class="value">३०/१२/२००१</td></tr>
+
+<tr><td class="label">जन्म दिवस</td><td class="colon">:</td><td class="value">रविवार</td></tr>
+
+<tr><td class="label">जन्म वेळ</td><td class="colon">:</td><td class="value">सकाळी ६:४०</td></tr>
+
+<tr><td class="label">जन्म ठिकाण</td><td class="colon">:</td><td class="value">नाशिक</td></tr>
+
+<tr><td class="label">उंची</td><td class="colon">:</td><td class="value">५ फूट ८ इंच</td></tr>
+
+<tr><td class="label">रक्तगट</td><td class="colon">:</td><td class="value">O+</td></tr>
+
+<tr><td class="label">जात</td><td class="colon">:</td><td class="value">एन टी डी वंजारी</td></tr>
+
+<tr><td class="label">कुलदैवत</td><td class="colon">:</td><td class="value">रेणुका माता</td></tr>
+
+<tr><td class="label">भाऊ</td><td class="colon">:</td><td class="value">दिपक विलास आहेर</td></tr>
+
+<tr><td class="label">वडील</td><td class="colon">:</td><td class="value">विलास अबालू आहेर</td></tr>
+
+<tr><td class="label">आई</td><td class="colon">:</td><td class="value">शिला विलास आहेर</td></tr>
+
+<tr><td class="label">कुटुंब व्यवसाय</td><td class="colon">:</td><td class="value">हॉटेल व्यवसाय</td></tr>
+
+<tr><td class="label">पत्ता</td><td class="colon">:</td>
+<td class="value">
+ध्रुव नगर, शिवाजी नगर,<br>
+सातपूर, नाशिक
+</td>
+</tr>
+
+<tr><td class="label">संपर्क</td><td class="colon">:</td><td class="value">9270417889 / 9623479098</td></tr>
+
+</table>
+
+<div class="section">
+
+<h3>जन्म कुंडली</h3>
+
+<table class="table">
+
+<tr><td class="label">रास</td><td class="colon">:</td><td class="value">धनु</td></tr>
+
+<tr><td class="label">नक्षत्र</td><td class="colon">:</td><td class="value">मूळ</td></tr>
+
+<tr><td class="label">गण</td><td class="colon">:</td><td class="value">राक्षस</td></tr>
+
+<tr><td class="label">नाडी</td><td class="colon">:</td><td class="value">आदि</td></tr>
+
+<tr><td class="label">लग्न</td><td class="colon">:</td><td class="value">वृषभ</td></tr>
+
+</table>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="downloadPDF()">Download / Print</button>
+
+<button onclick="shareWhatsApp()">Share WhatsApp</button>
+
+</div>
+
+<div class="footer">
+
+|| शुभम भवतु ||
+
+</div>
+
+</div>
+
+</body>
+</html>
